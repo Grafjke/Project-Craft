@@ -25,6 +25,7 @@ namespace ProjectCraft._Server
         private bool _isChasingTarget;
 
         public bool IsAutoAttackActive => _isAutoAttackActive;
+        public event System.Action OnAttackExecuted;
 
         private void Awake()
         {
@@ -163,6 +164,7 @@ namespace ProjectCraft._Server
                     target.TakeDamage(damageInfo);
                 }
             }
+            OnAttackExecuted?.Invoke();
         }
 
         private UniversalItemData GetEquippedWeapon()

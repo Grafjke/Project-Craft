@@ -1,0 +1,1 @@
+tree "Assets\_Project" /f /a | findstr /v "\.meta$" > tree.txt

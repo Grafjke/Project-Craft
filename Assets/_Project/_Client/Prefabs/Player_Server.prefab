@@ -48,6 +48,8 @@ GameObject:
   - component: {fileID: 7216877757102338703}
   - component: {fileID: 1227202379997816633}
   - component: {fileID: 292204201093642938}
+  - component: {fileID: 1114051445212411663}
+  - component: {fileID: 2255440740780478787}
   m_Layer: 0
   m_Name: Player_Server
   m_TagString: Untagged
@@ -84,9 +86,9 @@ NavMeshAgent:
   m_AgentTypeID: 0
   m_Radius: 0.5
   m_Speed: 3.5
-  m_Acceleration: 8
+  m_Acceleration: 30
   avoidancePriority: 50
-  m_AngularSpeed: 120
+  m_AngularSpeed: 720
   m_StoppingDistance: 0
   m_AutoTraverseOffMeshLink: 1
   m_AutoBraking: 1
@@ -209,6 +211,42 @@ MonoBehaviour:
   unarmedRange: 2
   unarmedCooldown: 1.2
   defaultRangedProjectilePrefab: {fileID: 1115763855757945758, guid: 8a713579708c3234d948db2dc459b4ec, type: 3}
+--- !u!136 &1114051445212411663
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6349225289966411016}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1.9180665
+  m_Direction: 1
+  m_Center: {x: 0, y: 1.0848055, z: 0}
+--- !u!114 &2255440740780478787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6349225289966411016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18c4f4fbaa7d2794b99845f8259e3dc9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectCraft._Client.ClientPlayerAnimator
+  animator: {fileID: 0}
 --- !u!1 &7417654838335315908
 GameObject:
   m_ObjectHideFlags: 0
@@ -292,6 +330,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: character
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: a4725c6795dd7f24c8827d1572b363f8, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 34cd93525d8e4f544806e1688a99fcaa, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -299,37 +341,7 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a4725c6795dd7f24c8827d1572b363f8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6636472329667614373}
-    - targetCorrespondingSourceObject: {fileID: 6480168838122525204, guid: a4725c6795dd7f24c8827d1572b363f8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 8730746518533172883}
   m_SourcePrefab: {fileID: 100100000, guid: a4725c6795dd7f24c8827d1572b363f8, type: 3}
---- !u!1 &3420798460198518167 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6480168838122525204, guid: a4725c6795dd7f24c8827d1572b363f8, type: 3}
-  m_PrefabInstance: {fileID: 8545352878117400451}
-  m_PrefabAsset: {fileID: 0}
---- !u!95 &8730746518533172883
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3420798460198518167}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 34cd93525d8e4f544806e1688a99fcaa, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!4 &8150820810575169640 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a4725c6795dd7f24c8827d1572b363f8, type: 3}

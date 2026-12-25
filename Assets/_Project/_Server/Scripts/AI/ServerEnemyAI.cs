@@ -19,7 +19,8 @@ namespace ProjectCraft._Server
         private IDamageable _targetPlayer;
         private Vector3 _startPosition;
         private float _attackTimer;
-
+        public event System.Action OnEnemyAttack;
+        
         private void Awake()
         {
             _agent = GetComponent<NavMeshAgent>();
@@ -134,6 +135,7 @@ namespace ProjectCraft._Server
             };
 
             _targetPlayer.TakeDamage(dmg);
+            OnEnemyAttack?.Invoke();
         }
 
         private void LookAtTarget(Vector3 targetPos)

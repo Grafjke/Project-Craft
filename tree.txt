@@ -1,6 +1,6 @@
 Структура папок
-Серийный номер тома: 9C0E-E0FB
-E:.
+Серийный номер тома: 00000071 9C0E:E0FB
+E:\PROJS\GIT\PROJECT-CRAFT\ASSETS\_PROJECT
 |   
 +---_Client
 |   |   emty_equip_slot.png
@@ -22,6 +22,7 @@ E:.
 |   |   |   |       Player_Animator.controller
 |   |   |   |       
 |   |   |   \---goblin
+|   |   |           Enemy_Animator Controller.controller
 |   |   |           goblin.fbx
 |   |   |           Goblin_Texture.png
 |   |   |           
@@ -97,7 +98,9 @@ E:.
 |   |   |       UI_WorldHeadbarsController.cs
 |   |   |       
 |   |   \---Visuals
+|   |           ClientEnemyAnimator.cs
 |   |           ClientInputController.cs
+|   |           ClientPlayerAnimator.cs
 |   |           
 |   \---Sprites
 +---_Server
