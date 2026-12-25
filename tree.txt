@@ -1,0 +1,189 @@
+Структура папок
+Серийный номер тома: 9C0E-E0FB
+E:.
+|   
++---_Client
+|   |   emty_equip_slot.png
+|   |   emty_skill_slot.png
+|   |   melee_skill.jpg
+|   |   ore.png
+|   |   soul_capsule.png
+|   |   Staff.jpg
+|   |   sword.png
+|   |   
+|   +---Models
+|   |   |   
+|   |   +---Characters
+|   |   |   |   
+|   |   |   +---character
+|   |   |   |       character.fbx
+|   |   |   |       Char_Text.png
+|   |   |   |       Char_Texture.mat
+|   |   |   |       Player_Animator.controller
+|   |   |   |       
+|   |   |   \---goblin
+|   |   |           goblin.fbx
+|   |   |           Goblin_Texture.png
+|   |   |           
+|   |   +---Environment
+|   |   |   |   
+|   |   |   +---Floor
+|   |   |   |   |   
+|   |   |   |   \---Floor_Tile
+|   |   |   |           Floor.mat
+|   |   |   |           Floor_Mat.png
+|   |   |   |           Floor_Tile.fbx
+|   |   |   |           
+|   |   |   \---Wall_Tile
+|   |   |       |   
+|   |   |       +---Wall
+|   |   |       |       Wall.fbx
+|   |   |       |       Wall_Tile.mat
+|   |   |       |       Wall_Tile_Mat.png
+|   |   |       |       
+|   |   |       \---Wall_Corner
+|   |   |               Wall_Corner.fbx
+|   |   |               Wall_Corner.mat
+|   |   |               Wall_Corner_Mat.png
+|   |   |               
+|   |   \---Items
+|   |       |   
+|   |       +---shield
+|   |       |       shield.fbx
+|   |       |       shield.mat
+|   |       |       Shield_Mat.png
+|   |       |       
+|   |       \---sword
+|   |               sword.fbx
+|   |               sword.mat
+|   |               Sword_Mat.png
+|   |               
+|   +---Prefabs
+|   |       Canvas.prefab
+|   |       CraftItemButtonPrefab.prefab
+|   |       EquipmentSlot.prefab
+|   |       EventSystem.prefab
+|   |       Floor_Tile.prefab
+|   |       InventorySlot_Prefab.prefab
+|   |       Player_Server.prefab
+|   |       Recipe_Slot_Prefab.prefab
+|   |       Server_Enemy.prefab
+|   |       TestProjPrefab.prefab
+|   |       UI_Bootstrapper.prefab
+|   |       Wall.prefab
+|   |       Wall_Corner.prefab
+|   |       
+|   +---Scripts
+|   |   |   
+|   |   +---Camera
+|   |   |       IsometricCameraFollow.cs
+|   |   |       
+|   |   +---UI
+|   |   |       IInteractableUIWindow.cs
+|   |   |       UI_AltarWindowController.cs
+|   |   |       UI_Bootstrapper.cs
+|   |   |       UI_CharacterWindowController.cs
+|   |   |       UI_CraftItemButton.cs
+|   |   |       UI_CraftMaterialSlot.cs
+|   |   |       UI_CraftWindowController.cs
+|   |   |       UI_DevCheatConsole.cs
+|   |   |       UI_EquipmentSlot.cs
+|   |   |       UI_HUDActionBar.cs
+|   |   |       UI_InventorySlot.cs
+|   |   |       UI_InventoryWindowController.cs
+|   |   |       UI_PlayerHUDController.cs
+|   |   |       UI_TargetFrameController.cs
+|   |   |       UI_WindowManager.cs
+|   |   |       UI_WorldHeadbarsController.cs
+|   |   |       
+|   |   \---Visuals
+|   |           ClientInputController.cs
+|   |           
+|   \---Sprites
++---_Server
+|   |   
+|   \---Scripts
+|       |   IDamageable.cs
+|       |   IInteractable.cs
+|       |   
+|       +---AI
+|       |       ServerEnemyAI.cs
+|       |       
+|       +---Combat
+|       |       DamageCalculator.cs
+|       |       ServerCombatController.cs
+|       |       ServerEnemyEntity.cs
+|       |       ServerHomingProjectile.cs
+|       |       ServerMovementController.cs
+|       |       ServerTargetController.cs
+|       |       
+|       +---Equipment
+|       |       ServerPlayerEquipment.cs
+|       |       
+|       +---Inventory
+|       |       ServerPlayerInventory.cs
+|       |       
+|       +---Npc's
+|       |       ServerNPCAltar.cs
+|       |       ServerNPCBlacksmith.cs
+|       |       ServerNPCPortalKeeper.cs
+|       |       
+|       +---Skills
+|       |       ServerPlayerSkills.cs
+|       |       
+|       \---Systems
+|               ServerCraftSystem.cs
+|               ServerPlayerEntity.cs
+|               
+\---_Shared
+    |   
+    +---Resources
+    |   |   
+    |   \---ScriptableObjects
+    |       |   Test_Enemy.asset
+    |       |   
+    |       +---Items
+    |       |   |   
+    |       |   +---Capsules
+    |       |   |       Test_Capsule.asset
+    |       |   |       
+    |       |   +---Equipments
+    |       |   |   |   
+    |       |   |   \---Weapons
+    |       |   |           Eq_RustySword.asset
+    |       |   |           sword1 1.asset
+    |       |   |           sword1 2.asset
+    |       |   |           sword1 3.asset
+    |       |   |           sword1.asset
+    |       |   |           Test_Staff.asset
+    |       |   |           
+    |       |   \---Materials
+    |       |           IronOre.asset
+    |       |           
+    |       \---Skills
+    |               Crushing_Strike.asset
+    |               
+    +---Scenes
+    |   |   Citadel_Prototype.unity
+    |   |   Instance_Prototype.unity
+    |   |   
+    |   +---Citadel_Prototype
+    |   |       NavMesh-Ground.asset
+    |   |       
+    |   \---Instance_Prototype
+    |           NavMesh-Ground.asset
+    |           NavMesh-NavMesh Surface.asset
+    |           
+    \---Scripts
+        |   
+        +---DataModels
+        |       EnemyData.cs
+        |       UniversalItemData.cs
+        |       UniversalSkillData.cs
+        |       
+        +---Formulas
+        \---Types
+                GameTypes.cs
+                IItemSlotClickHandler.cs
+                InventorySlot.cs
+                
